@@ -13,9 +13,9 @@ This API will be called when a user selects one of the predefined Test's
 - **Response**
 `{
   "trafficDefinition": {
-    "userCount": 1, //Integer
-    "rampUpDuration": 10, //Integer
-    "repeatCount": 1000 //Integer
+    "userCount": 1,
+    "rampUpDuration": 10,
+    "repeatCount": 1000
   },
   "executionPlan": {
     "baseUrl": "URL",
@@ -32,10 +32,10 @@ This API will be called when a user selects one of the predefined Test's
         "dataFileColumnNames": [
           "COLUMN_NAME"
         ],
-        "requestMethodType": "GET", //GET, POST etc
+        "requestMethodType": "GET",
         "path": "PATH",
         "requestBody": {
-          "paramName": "{Data_File_Column_Name}" // For POST body
+          "paramName": "{Data_File_Column_Name}"
         }
       }
     ] 
