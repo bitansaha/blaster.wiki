@@ -80,4 +80,41 @@ This POST call will be called to create a new Test
       }
     ] 
   }
+}`
+
+### Modify an Existing Test
+This PUT call will be called to modify an existing Test
+- **Request path:** /tests/{testName}
+- **HTTP Method:** PUT
+- **Request BODY:**
+`{
+  "testDefinition": {
+    "testName": "TEST_NAME",
+    "userCount": 1,
+    "rampUpDuration": 10,
+    "repeatCount": 1000
+  },
+  "executionPlan": {
+    "baseUrl": "URL",
+    "headers": [
+      {
+        "key": "HEADER_NAME",
+        "value": "HEADER_VALUE"
+      }
+    ],
+    "scenarios": [
+      {
+        "name": "SCENARIO_NAME",
+        "fileName": "FILE_NAME",
+        "dataFileColumnNames": [
+          "COLUMN_NAME"
+        ],
+        "requestMethodType": "GET",
+        "path": "PATH",
+        "requestBody": {
+          "paramName": "{Data_File_Column_Name}"
+        }
+      }
+    ] 
+  }
 }` 
