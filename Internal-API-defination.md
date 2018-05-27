@@ -12,7 +12,8 @@ This API will be called when a user selects one of the predefined Test's
 - **Request path:** /tests/{testName}
 - **Response**
 `{
-  "trafficDefinition": {
+  "testDefinition": {
+    "testName": "TEST_NAME",
     "userCount": 1,
     "rampUpDuration": 10,
     "repeatCount": 1000
